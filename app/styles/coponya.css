@@ -1,0 +1,62 @@
+/* ===== Coponya identity on top of Salla Raed (React) ===== */
+
+@font-face {
+  font-family: 'Alexandria';
+  src: url('./fonts/Alexandria-Variable.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* The engine sets the merchant colours inline on <html>; !important keeps
+   Coponya's colours regardless of the dashboard colour setting. */
+html {
+  --color-primary: #146b5b !important;
+  --color-primary-dark: #173832 !important;
+  --color-primary-light: #e6f1ec !important;
+  --color-primary-reverse: #ffffff !important;
+  --font-ar: 'Alexandria', system-ui, sans-serif !important;
+  --font-main: 'Alexandria', system-ui, sans-serif !important;
+
+  --coponya-green: #146b5b;
+  --coponya-green-dark: #173832;
+  --coponya-orange: #E07B1F;
+  --coponya-orange-soft: #f5b77e;
+  --coponya-mist: #e6f1ec;
+  --coponya-ink: #1F2A27;
+}
+
+body,
+button,
+input,
+select,
+textarea {
+  font-family: 'Alexandria', system-ui, sans-serif;
+}
+
+/* Buttons */
+.s-button-primary {
+  border-radius: 12px;
+  box-shadow: 0 9px 18px rgba(20, 107, 91, .17);
+}
+
+/* Orange accent for offers and sale prices */
+.s-product-card-sale-price,
+.s-product-card-sale-price h4,
+.s-product-card-promotion-title,
+.promotion-title {
+  color: var(--coponya-orange);
+}
+.btn--coupon {
+  background-color: var(--coponya-orange);
+  color: #fff;
+}
+
+/* Footer */
+.store-footer {
+  background-color: var(--coponya-green-dark);
+  color: #d4e4dd;
+}
+.store-footer a:hover {
+  color: var(--coponya-orange-soft);
+}
